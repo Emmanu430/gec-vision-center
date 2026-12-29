@@ -1,0 +1,88 @@
+---
+import Navbar from "../components/Navbar.astro";
+---
+
+<section id="hero" class="relative min-h-screen flex flex-col justify-between px-6 md:px-20 text-white overflow-hidden">
+  <Navbar />
+
+  <!-- Main Headline -->
+  <div class="flex flex-col justify-center flex-1 py-12">
+    <!-- Eyebrow Pill -->
+    <div class="inline-flex items-center gap-2 w-fit px-3.5 py-1.5 mb-6 rounded-full border border-mint/25 bg-navy/40 backdrop-blur-sm text-xs font-medium text-mint tracking-wide">
+      <span class="w-2 h-2 rounded-full bg-gold"></span>
+      Clearer Vision. A Brighter Tomorrow.
+    </div>
+
+    <h1 class="font-heading text-5xl md:text-7xl max-w-xl leading-[1.08] tracking-tight">
+      Your vision, checked with <span class="text-gold italic">care.</span>
+    </h1>
+  </div>
+
+  <!-- Bottom Row -->
+  <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-10 pb-12 md:pb-16 relative z-10">
+    <!-- Left CTA -->
+    <div class="max-w-xs">
+      <p class="text-base text-mint/85">
+        A quick, friendly screening that gives you a clear picture of your eye health.
+      </p>
+      <button
+        type="button"
+        class="bg-gold hover:bg-mint transition-colors px-5 py-2.5 mt-5 text-navy font-semibold text-base flex items-center justify-center gap-2 cursor-pointer"
+      >
+        Start my check
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Right Info + Bottle -->
+    <div class="flex items-end ">
+      <img
+        src="/images/eyedrop.png"
+        alt="GEC Vision Centre eye drops"
+        class="hidden lg:block w-36 xl:w-44 -mb-16 bottle select-none pointer-events-none"
+      />
+      <div class="max-w-xs drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+        <p class="font-heading text-xl md:text-2xl text-gold pb-2">
+          Clearer sight, every day
+        </p>
+        <p class="text-mint/90 text-sm md:text-base">
+          Our specialists pair precise testing with modern equipment to protect your vision for years to come.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #hero {
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(0, 20, 39, 0.96) 0%,
+        rgba(0, 20, 39, 0.88) 44%,
+        rgba(10, 35, 74, 0.35) 72%,
+        rgba(10, 35, 74, 0.2) 100%
+      ),
+      url("/images/option1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center right;
+  }
+
+  .bottle {
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.45));
+  }
+</style>
