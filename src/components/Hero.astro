@@ -2,7 +2,7 @@
 import Navbar from "../components/Navbar.astro";
 ---
 
-<section id="hero" class="relative min-h-screen flex flex-col justify-between px-6 md:px-20 text-white overflow-hidden">
+<section id="hero" class="relative min-h-screen flex flex-col justify-between px-6 md:px-20 text-white">
   <Navbar />
 
   <!-- Main Headline -->
@@ -48,11 +48,11 @@ import Navbar from "../components/Navbar.astro";
     </div>
 
     <!-- Right Info + Bottle -->
-    <div class="flex items-end ">
+    <div class="flex items-end">
       <img
         src="/images/eyedrop.png"
         alt="GEC Vision Centre eye drops"
-        class="hidden lg:block w-36 xl:w-44 -mb-16 bottle select-none pointer-events-none"
+        class="hidden lg:block w-36 xl:w-44 -mb-22 bottle select-none pointer-events-none"
       />
       <div class="max-w-xs drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
         <p class="font-heading text-xl md:text-2xl text-gold pb-2">
@@ -65,9 +65,10 @@ import Navbar from "../components/Navbar.astro";
     </div>
   </div>
 </section>
-<section class="bg-white text-navy py-20 md:py-28 px-6 md:px-20">
+
+<section id="trust" class="relative z-20 bg-white text-navy py-20 md:py-28 px-6 md:px-20">
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start max-w-7xl mx-auto">
-    
+
     <!-- Left Column: Eyebrow + Feature Image -->
     <div class="lg:col-span-3 flex flex-col justify-between gap-10">
       <p class="text-sm font-medium tracking-widest uppercase text-teal">
