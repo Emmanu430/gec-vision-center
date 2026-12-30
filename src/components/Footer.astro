@@ -1,0 +1,51 @@
+---
+// src/components/Footer.astro
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-navy text-white border-t border-white/10 px-6 md:px-20 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+
+    <!-- Brand -->
+    <div class="md:col-span-5">
+      <a href="#hero" class="flex items-center gap-3">
+        <img src="/images/logo.svg" alt="" width="48" height="32" />
+        <div>
+          <p class="font-heading text-2xl leading-none">GEC</p>
+          <p class="text-[11px] tracking-[0.3em] text-white/80 mt-1">VISION CENTRE</p>
+        </div>
+      </a>
+      <p class="text-mint/80 mt-6 max-w-sm leading-relaxed">
+        Professional eye care, modern technology, and a healthier tomorrow for you.
+      </p>
+    </div>
+
+    <!-- Quick links -->
+    <nav class="md:col-span-3" aria-label="Footer">
+      <p class="text-sm uppercase tracking-widest text-gold mb-5">Explore</p>
+      <ul class="space-y-3 text-mint/85">
+        <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
+        <li><a href="#screening" class="hover:text-gold transition-colors">Screening</a></li>
+        <li><a href="#about" class="hover:text-gold transition-colors">About</a></li>
+        <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Contact summary -->
+    <div class="md:col-span-4">
+      <p class="text-sm uppercase tracking-widest text-gold mb-5">Visit us</p>
+      <ul class="space-y-3 text-mint/85">
+        <li>Placeholder street address, city</li>
+        <li><a href="tel:+000000000000" class="hover:text-gold transition-colors">+00 000 000 0000</a></li>
+        <li><a href="mailto:hello@example.com" class="hover:text-gold transition-colors">hello@example.com</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="max-w-7xl mx-auto mt-16 pt-6 border-t border-white/10 flex flex-col md:flex-row justify-between gap-4 text-sm text-white/60">
+    <p>&copy; {year} GEC Vision Centre. All rights reserved.</p>
+    <p>Screenings don't replace a full eye exam.</p>
+  </div>
+</footer>

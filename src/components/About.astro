@@ -1,16 +1,117 @@
-<section id="about" class="py-20 px-6 md:px-20 h-screen">
-   <div class="space-y-2.5">
-    <p class="text-sm font-medium tracking-widest uppercase text-teal">
-about us
-    </p>
+---
+// src/components/About.astro
+---
 
+<section id="about" class="bg-white text-navy py-20 md:py-28 px-6 md:px-20">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center">
+    
+    <!-- Left Column: Image + Accent Frame + Floating Badge -->
+    <div class="lg:col-span-5 relative">
+      <div class="relative z-10 overflow-hidden aspect-[4/5]">
+        <img
+          src="/images/option2.jpg"
+          alt="Optometrist conducting an eye exam at GEC Vision Centre"
+          class="w-full h-full object-cover"
+        />
+      </div>
 
-    <p class="text-4xl md:text-5xl text-black">
-      Care for your eyes.<span class="text-gold"> Clarity for life.</span>
-    </p>
-    <p class="text-sm text-mint">
-      Explore our eye care and optical services, delivered with attention to
-      your vision.
-    </p>
+      <!-- Subtle Gold Corner Accent -->
+      <div
+        class="hidden sm:block absolute -top-4 -left-4 w-28 h-28 border-t-2 border-l-2 border-gold pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Floating Navy Badge -->
+      <div class="absolute -bottom-6 -right-3 md:-right-6 z-20 bg-navy text-white px-6 py-5 shadow-xl border-l-4 border-gold">
+        <p class="font-heading text-4xl text-gold leading-none">15+</p>
+        <p class="text-xs uppercase tracking-[0.15em] text-mint/90 mt-1.5">
+          Years of Care
+        </p>
+      </div>
+    </div>
+
+    <!-- Right Column: Story + Highlights + Checklist -->
+    <div class="lg:col-span-7 mt-6 lg:mt-0">
+      <div class="inline-flex items-center gap-2 text-xs font-medium tracking-[0.2em] uppercase text-teal mb-4">
+        About GEC Vision Centre
+      </div>
+
+      <h2 class="font-heading text-4xl md:text-5xl leading-[1.12] tracking-tight text-navy mb-6">
+        Clinical precision, <span class="text-teal ">personal care.</span>
+      </h2>
+
+      <p class="text-base md:text-lg text-navy/80 leading-relaxed mb-4">
+        At GEC Vision Centre, we believe clear sight is the foundation of a confident life. Our team combines modern diagnostic equipment with unhurried, one-on-one consultations so you always understand your eye health.
+      </p>
+
+      <p class="text-sm md:text-base text-navy/70 leading-relaxed mb-8">
+        Whether you are coming in for a routine screening, updated lenses, or everyday relief from digital eye strain, every visit is built around comfort, accuracy, and long-term care.
+      </p>
+
+      <!-- 2x2 Feature Checklist -->
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm font-medium text-navy mb-8">
+        <li class="flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-gold shrink-0"></span>
+          Certified optometrists
+        </li>
+        <li class="flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-gold shrink-0"></span>
+          Modern equipment
+        </li>
+        <li class="flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-gold shrink-0"></span>
+          Child &amp; adult care
+        </li>
+        <li class="flex items-center gap-2.5">
+          <span class="w-2 h-2 rounded-full bg-gold shrink-0"></span>
+          Flexible appointments
+        </li>
+      </ul>
+
+      <!-- Value Highlights Row -->
+      <div class="grid grid-cols-3 gap-6 py-6 border-y border-navy/10 mb-8">
+        <div>
+          <p class="font-heading text-2xl md:text-3xl text-navy">15+</p>
+          <p class="text-[11px] uppercase tracking-[0.15em] text-teal mt-1">
+            Years of Care
+          </p>
+        </div>
+        <div>
+          <p class="font-heading text-2xl md:text-3xl text-navy">Modern</p>
+          <p class="text-[11px] uppercase tracking-[0.15em] text-teal mt-1">
+            Diagnostic Tools
+          </p>
+        </div>
+        <div>
+          <p class="font-heading text-2xl md:text-3xl text-navy">1-on-1</p>
+          <p class="text-[11px] uppercase tracking-[0.15em] text-teal mt-1">
+            Personal Guidance
+          </p>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <a
+        href="#contact"
+        class="inline-flex items-center gap-2 bg-navy hover:bg-teal transition-colors px-6 py-3 text-white font-semibold text-sm"
+      >
+        Meet our specialists
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" />
+        </svg>
+      </a>
+    </div>
+
   </div>
 </section>
