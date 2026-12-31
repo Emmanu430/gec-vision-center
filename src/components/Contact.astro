@@ -1,3 +1,4 @@
+
 ---
 // src/components/Contact.astro
 ---
@@ -8,11 +9,14 @@
     <!-- Left: heading and details -->
     <div>
       <p class="text-sm uppercase tracking-widest text-gold">Contact</p>
+
       <h2 class="font-heading text-4xl md:text-5xl leading-[1.1] mt-3">
         Book your visit today
       </h2>
+
       <p class="text-mint/85 mt-6 leading-relaxed max-w-md">
-        Placeholder: a sentence inviting people to book, or to call with questions.
+        Have questions or need an eye examination? Get in touch with our team
+        and we'll be happy to assist you.
       </p>
 
       <ul class="mt-10 space-y-6">
@@ -20,56 +24,140 @@
           <p class="text-sm uppercase tracking-widest text-mint/60">Address</p>
           <p class="mt-1">Placeholder street address, city</p>
         </li>
+
         <li>
           <p class="text-sm uppercase tracking-widest text-mint/60">Phone</p>
-          <a href="tel:+000000000000" class="mt-1 inline-block hover:text-gold transition-colors">+00 000 000 0000</a>
+          <a href="tel:+2348054249029"
+            class="hover:text-gold transition-colors">
+            +234 805 424 9029
+          </a>
         </li>
+
         <li>
           <p class="text-sm uppercase tracking-widest text-mint/60">Email</p>
-          <a href="mailto:hello@example.com" class="mt-1 inline-block hover:text-gold transition-colors">hello@example.com</a>
+          <a href="mailto:hello@example.com"
+            class="mt-1 inline-block hover:text-gold transition-colors">
+            hello@example.com
+          </a>
         </li>
+
         <li>
-          <p class="text-sm uppercase tracking-widest text-mint/60">Opening hours</p>
+          <p class="text-sm uppercase tracking-widest text-mint/60">
+            Opening hours
+          </p>
           <p class="mt-1">Mon–Fri 9:00–18:00, Sat 10:00–14:00</p>
         </li>
       </ul>
     </div>
 
     <!-- Right: booking form -->
-    <form class="bg-white text-navy p-8 md:p-10 rounded-2xl shadow-xl space-y-5">
+    <form
+      id="appointment-form"
+      class="bg-white text-navy p-8 md:p-10 rounded-2xl shadow-xl space-y-5"
+    >
       <div>
-        <label for="name" class="block text-sm font-medium mb-1.5">Full name</label>
-        <input id="name" name="name" type="text" required
-          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary" />
+        <label for="name" class="block text-sm font-medium mb-1.5">
+          Full name
+        </label>
+        <input
+          id="name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary"
+        />
       </div>
 
       <div>
-        <label for="email" class="block text-sm font-medium mb-1.5">Email</label>
-        <input id="email" name="email" type="email" required
-          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary" />
+        <label for="email" class="block text-sm font-medium mb-1.5">
+          Email
+        </label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary"
+        />
       </div>
 
       <div>
-        <label for="phone" class="block text-sm font-medium mb-1.5">Phone</label>
-        <input id="phone" name="phone" type="tel"
-          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary" />
+        <label for="phone" class="block text-sm font-medium mb-1.5">
+          Phone
+        </label>
+        <input
+          id="phone"
+          name="phone"
+          type="tel"
+          autocomplete="tel"
+          required
+          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary"
+        />
       </div>
 
       <div>
-        <label for="message" class="block text-sm font-medium mb-1.5">How can we help?</label>
-        <textarea id="message" name="message" rows="4"
-          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary"></textarea>
+        <label for="message" class="block text-sm font-medium mb-1.5">
+          How can we help?
+        </label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          class="w-full border border-navy/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary"
+        ></textarea>
       </div>
 
-      <button type="submit"
-        class="w-full bg-gold hover:bg-mint transition-colors text-navy font-semibold py-3 cursor-pointer">
+      <button
+        type="submit"
+        class="w-full bg-gold hover:bg-mint transition-colors text-navy font-semibold py-3 cursor-pointer"
+      >
         Request appointment
       </button>
 
       <p class="text-xs text-navy/60">
-        Screenings don't replace a full eye exam. We'll only use your details to respond to your request.
+        Screenings don't replace a full eye exam. We'll only use your details
+        to respond to your request.
       </p>
     </form>
 
   </div>
 </section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>(
+    "#appointment-form"
+  );
+
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const formData = new FormData(form);
+
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const phone = formData.get("phone");
+    const message = formData.get("message");
+
+    const whatsappMessage = `
+Hello GEC! I'd like to request an appointment.
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+
+Additional information:
+${message || "No additional information provided."}
+
+Please let me know your availability. Thank you!
+    `;
+
+    const clinicNumber = "2348054249029";
+
+    const whatsappURL =
+      `https://wa.me/${clinicNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  });
+</script>

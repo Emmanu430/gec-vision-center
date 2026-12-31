@@ -2,14 +2,14 @@
 import Navbar from "../components/Navbar.astro";
 ---
 
-<section id="hero" class=" relative min-h-screen flex flex-col justify-between px-6 md:px-20 text-white">
+<section
+  id="hero"
+  class="relative min-h-screen flex flex-col justify-between px-6 md:px-20 text-white"
+>
   <Navbar />
 
   <!-- Main Headline -->
   <div class="flex flex-col justify-center flex-1 py-12">
-    
-    
-
     <h1 class="font-heading text-5xl md:text-7xl max-w-xl leading-[1.08] tracking-tight">
       Your vision, checked with <span class="text-gold">care.</span>
     </h1>
@@ -20,13 +20,20 @@ import Navbar from "../components/Navbar.astro";
     <!-- Left CTA -->
     <div class="max-w-xs">
       <p class="text-base text-mint/85">
-        A quick, friendly screening that gives you a clear picture of your eye health.
+        A quick, friendly screening that gives you a clear picture of your eye
+        health.
       </p>
       <button
         type="button"
         class="bg-gold hover:bg-mint transition-colors px-5 py-2.5 mt-5 text-navy font-semibold text-base flex items-center justify-center gap-2 cursor-pointer"
       >
-        Book an Appointment
+        <a
+          href="https://wa.me/234XXXXXXXXXX?text=Hello%2C%20I%20would%20like%20to%20book%20an%20eye%20consultation."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book an Appointment
+        </a>{" "}
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="20"
@@ -56,16 +63,19 @@ import Navbar from "../components/Navbar.astro";
           Clearer sight, every day
         </p>
         <p class="text-mint/90 text-sm md:text-base">
-          Our specialists pair precise testing with modern equipment to protect your vision for years to come.
+          Our specialists pair precise testing with modern equipment to protect
+          your vision for years to come.
         </p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="trust" class="relative z-20 bg-white text-navy py-20 md:py-28 px-6 md:px-20">
+<section
+  id="trust"
+  class="relative z-20 bg-white text-navy py-20 md:py-28 px-6 md:px-20"
+>
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start max-w-7xl mx-auto">
-
     <!-- Left Column: Eyebrow + Feature Image -->
     <div class="lg:col-span-3 flex flex-col justify-between gap-10">
       <p class="text-sm font-medium tracking-widest uppercase text-teal">
@@ -105,7 +115,6 @@ import Navbar from "../components/Navbar.astro";
         with clear, personal guidance.
       </p>
     </div>
-
   </div>
 </section>
 
